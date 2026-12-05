@@ -24,3 +24,9 @@ Run ingestion with either chunking strategy:
 Run the benchmark and view `comparison.md`:
 - `python benchmark.py`
 - `Get-Content comparison.md`
+
+## Deliverable Status
+- Verified flag-selectable chunking (ixed vs sentence) and comparison.md metrics.
+
+## Deliverable Status
+- Verified flag-selectable chunking (ixed vs sentence) and comparison.md metrics.
